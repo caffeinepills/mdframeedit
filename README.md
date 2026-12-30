@@ -79,6 +79,12 @@ if you prefer.
 
 ---
 
+## 2.11
+
+** Changed **
+
+* Shadow texture now uses black RGB instead of white for its transparent areas.
+
 ## 2.1
 
 ** New **

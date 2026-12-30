@@ -1,10 +1,10 @@
 from __future__ import annotations
 
-from dataclasses import field, dataclass
+from dataclasses import dataclass, field
 from enum import Enum
 from typing import TYPE_CHECKING
 
-VERSION = "2.1"
+VERSION = "2.11"
 
 
 class FormatError(ValueError):
